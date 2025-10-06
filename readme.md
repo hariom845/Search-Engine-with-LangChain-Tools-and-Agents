@@ -61,11 +61,6 @@ User Query ──► Streamlit UI
 
 ### 1️⃣ Clone the Repository
 
-```bash
-git clone https://github.com/yourusername/langchain-chat-with-search.git
-cd langchain-chat-with-search
-```
-
 ### 2️⃣ Create a Virtual Environment
 
 ```bash
